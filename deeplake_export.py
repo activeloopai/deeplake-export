@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 deeplake_export.py: save your Deep Lake datasets from app.activeloop.ai before the
-hosted platform shuts down on 2027-01-15, and check that the copies work without it.
+hosted platform shuts down on 2027-01-18, and check that the copies work without it.
 
 Requirements: Python >= 3.9 and
 
@@ -48,7 +48,7 @@ from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 
 TOOL_VERSION = "1.0.0"
 DEFAULT_API = "https://app.activeloop.ai"
-SHUTDOWN_DATE = "2027-01-15"
+SHUTDOWN_DATE = "2027-01-18"
 MIN_DEEPLAKE = (4, 7, 7)
 # Nothing listens on the discard port: an SDK call that still needs the backend fails at once.
 DEAD_ENDPOINT = "http://127.0.0.1:9"

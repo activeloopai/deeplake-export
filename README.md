@@ -1,13 +1,13 @@
 # Deep Lake export tool
 
-The hosted Activeloop platform (**app.activeloop.ai**) shuts down on **January 15, 2027**.
+The hosted Activeloop platform (**app.activeloop.ai**) shuts down on **January 18, 2027**.
 After that date, datasets stored in Activeloop-managed storage are **deleted** and `al://` paths stop working.
 
 `deeplake_export.py` copies your datasets to a folder you control, with all versions, branches and tags,
 and then checks that each copy opens **with the platform switched off**.
 
 > [!IMPORTANT]
-> Export before **January 15, 2027**. Large datasets can take hours or days to download, so start early.
+> Export before **January 18, 2027**. Large datasets can take hours or days to download, so start early.
 > The export can be stopped and resumed at any time: run the same command again.
 
 The open-source `deeplake` Python library is **not** affected. You can keep using it on your own
